@@ -1,0 +1,38 @@
+body {
+  background: linear-gradient(135deg, #003366, #006699);
+  color: #fff;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #000;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn-primary {
+  background-color: #ff8800;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #ff6600;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #004d80, #007bb5);
+}
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-radius: 12px;
+}
+
+.card img {
+    border: 3px solid #007bff;
+    padding: 2px;
+}
